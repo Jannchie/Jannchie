@@ -23,7 +23,7 @@
 
 ---
 
-[![CodeTime Trend](https://codetime.dev/api/widgets/trend.svg?uid=2&days=90&theme=dark&)](https://codetime.dev)
+[![harl heatmap](https://harl.jannchie.com/card/jannchie/heatmap.svg?lang=zh-CN&tz=540)](https://harl.jannchie.com/u/jannchie)
 
 ---
 
