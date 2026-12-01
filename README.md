@@ -19,11 +19,11 @@
 
 ---
 
-[![CodeTime Usage](https://codetime.dev/api/widgets/usage.svg?uid=2&theme=dark&style=detailed&range=today)](https://codetime.dev)
+[![harl summary](https://harl.jannchie.com/card/jannchie/summary.svg?range=7d)](https://harl.jannchie.com/u/jannchie)
 
 ---
 
-[![harl heatmap](https://harl.jannchie.com/card/jannchie/heatmap.svg?lang=zh-CN&tz=540)](https://harl.jannchie.com/u/jannchie)
+[![harl heatmap](https://harl.jannchie.com/card/jannchie/heatmap.svg?tz=540)](https://harl.jannchie.com/u/jannchie)
 
 ---
 
