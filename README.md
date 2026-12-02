@@ -19,7 +19,8 @@
 
 ---
 
-[![harl summary](https://harl.jannchie.com/card/jannchie/summary.svg?range=7d)](https://harl.jannchie.com/u/jannchie)
+[![harl tokens](https://harl.jannchie.com/card/jannchie/tokens.svg?range=365d&tz=540)](https://harl.jannchie.com/u/jannchie)
+[![harl cost](https://harl.jannchie.com/card/jannchie/cost.svg?range=365d&tz=540)](https://harl.jannchie.com/u/jannchie)
 
 ---
 
