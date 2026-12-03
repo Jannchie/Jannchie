@@ -19,8 +19,11 @@
 
 ---
 
-[![harl tokens](https://harl.jannchie.com/card/jannchie/tokens.svg?range=365d&tz=540)](https://harl.jannchie.com/u/jannchie)
-[![harl cost](https://harl.jannchie.com/card/jannchie/cost.svg?range=365d&tz=540)](https://harl.jannchie.com/u/jannchie)
+[![harl tokens](https://harl.jannchie.com/card/jannchie/tokens.svg?range=365d&chart=bar&tz=540)](https://harl.jannchie.com/u/jannchie)
+[![harl time](https://harl.jannchie.com/card/jannchie/time.svg?range=365d&chart=line&mode=cumulative&tz=540)](https://harl.jannchie.com/u/jannchie)
+[![harl chars](https://harl.jannchie.com/card/jannchie/chars.svg?range=365d&tz=540)](https://harl.jannchie.com/u/jannchie)
+[![harl cost](https://harl.jannchie.com/card/jannchie/cost.svg?range=365d&chart=bar&tz=540)](https://harl.jannchie.com/u/jannchie)
+
 
 ---
 
